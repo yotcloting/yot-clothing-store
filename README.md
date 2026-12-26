@@ -1,16 +1,28 @@
 # YOT CLOTHING
 
-Tienda Next.js 15 con portada y panel de administración preparado para Supabase.
+Tienda Next.js 15 con identidad minimalista y catálogo conectado a Supabase.
 
-## Activar el panel privado
-1. Crear un proyecto en Supabase.
-2. Copiar URL y clave anon/public a un archivo local `.env.local`, siguiendo `.env.example`.
-3. Ejecutar `supabase/schema.sql` en Supabase > SQL Editor.
-4. Crear un usuario administrador en Supabase Authentication > Users.
-5. Asignar a ese usuario el `app_metadata` `{"role":"admin"}` mediante un entorno de confianza / Admin API. No hacerlo desde el navegador.
-6. Entrar en `/admin` con ese usuario.
+## Lo que ya está preparado
+- Portada responsive con secciones Hombre, Mujer y Kids.
+- Catálogo público que lee los productos activos de Supabase.
+- Bolsa de compra visual (sin cobro ni creación de pedidos todavía).
+- Panel privado en `/admin`: acceso por Supabase Auth; alta, edición, ocultación y borrado de productos; consulta de pedidos cuando se active el checkout.
+- Tablas `products` y `orders` protegidas con RLS.
+- Tipos de base de datos en `types/database.ts`.
 
-El panel permite crear, editar, ocultar y borrar productos y consultar pedidos cuando se active el checkout. Las fotografías se añaden mediante URL; todavía no está habilitada la carga directa de archivos.
+## Configuración de despliegue
+Variables de entorno necesarias (copiar a Vercel o al entorno local):
+- `NEXT_PUBLIC_SUPABASE_URL`
+- `NEXT_PUBLIC_SUPABASE_ANON_KEY` (acepta la clave publicable `sb_publishable_...`)
+
+No subir nunca claves secretas ni contraseñas al repositorio.
+
+## Activar tu acceso de administrador
+1. En Supabase > Authentication > Users, crea un usuario con el correo que quieras usar para administrar la tienda.
+2. En un entorno de confianza, asigna a ese usuario el dato `app_metadata.role = admin` usando Supabase Admin API. Nunca incluyas la service-role key en el navegador ni en GitHub.
+3. Entra en `/admin` e inicia sesión con ese correo y contraseña.
+
+La política RLS permite gestionar productos y consultar pedidos únicamente a usuarios con ese rol. La tienda pública solo puede leer productos activos.
 
 ## Desarrollo
 ```bash
@@ -19,10 +31,11 @@ npm run dev
 ```
 
 ## Pendiente antes de vender
-- Crear/configurar Supabase y probar las políticas RLS.
-- Añadir almacenamiento de imágenes.
-- Integrar Stripe Checkout y webhook verificado para registrar pagos y pedidos.
-- Conectar el catálogo público a Supabase (la portada sigue mostrando datos de ejemplo por ahora).
-- Configurar dominio, envíos, impuestos, textos legales y correos transaccionales.
+- Conectar el repositorio a Vercel y configurar las dos variables de entorno.
+- Crear el usuario administrador y asignarle el rol seguro `admin`.
+- Configurar almacenamiento de imágenes.
+- Integrar Stripe Checkout y un webhook firmado para registrar pagos y pedidos.
+- Definir envíos, impuestos, devoluciones, privacidad, cookies y condiciones de venta.
+- Probar el recorrido completo antes de aceptar pagos.
 
-No hay claves ni pagos activos en el repositorio. Los productos de la portada son demostrativos.
+**Importante:** el checkout está desactivado. La bolsa es solo una vista previa y no acepta pagos. No publiques ni anuncies ventas hasta completar los puntos pendientes.
