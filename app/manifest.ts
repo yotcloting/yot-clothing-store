@@ -11,7 +11,7 @@ export default function manifest(): MetadataRoute.Manifest {
     orientation: "portrait",
     background_color: "#f3f1ec",
     theme_color: "#171715",
-    icons: [{ src: "/icons/yot-manager.svg", sizes: "any", type: "image/svg+xml", purpose: "any maskable" }],
+    icons: [{ src: "/icons/yot-manager.svg", sizes: "any", type: "image/svg+xml", purpose: "maskable" }],
     shortcuts: [{ name: "Abrir pedidos", short_name: "Pedidos", url: "/admin" }]
   };
 }
