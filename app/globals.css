@@ -70,3 +70,82 @@
  .manifesto{padding:70px 20px}
  .contact{padding:58px 22px}
 }
+
+
+/* Final mobile storefront composition to match the approved reference */
+@media(max-width:700px){
+ .announce{display:none}
+ .header{height:74px;padding:0 18px;display:flex;gap:14px}
+ .header .brand{margin:0 auto 0 0;gap:5px}
+ .header .mark{font-size:35px;letter-spacing:-5px}
+ .header .brand>span:last-child{font-size:8px;letter-spacing:3px}
+ .head-tools{display:flex;align-items:center;gap:16px}
+ .head-tools>button{position:relative;border:0;background:transparent;color:#fff;padding:0;display:grid;place-items:center}
+ .head-tools svg{width:24px;height:24px;stroke-width:1.8}
+ .head-tools .bag i{position:absolute;right:-8px;top:-9px;border-radius:50%;background:#fff;color:#111;font-style:normal;font-size:10px;font-weight:700;width:18px;height:18px;display:grid;place-items:center}
+ .header>.menu{display:none}
+ .hero{position:relative;display:block;padding:0;margin:0;min-height:390px;height:62vw;max-height:470px;overflow:hidden;background:#272727}
+ .hero-art{position:absolute;inset:0;margin:0;min-height:0;border-radius:0;background:linear-gradient(105deg,#242424 0%,#393939 42%,#c7c4bd 100%)}
+ .hero-art:before{content:"";position:absolute;left:48%;bottom:-12%;width:66%;height:88%;border-radius:48% 48% 8% 8%;background:linear-gradient(90deg,#f5f4f1 0%,#deddd8 48%,#faf9f6 100%);box-shadow:0 0 38px #0005}
+ .hero-art:after{content:"YOT";position:absolute;z-index:2;left:63%;top:48%;font-size:clamp(42px,12vw,76px);font-weight:900;font-style:italic;letter-spacing:-5px;color:#111;transform:rotate(-8deg)}
+ .model-shirt{position:absolute;z-index:3;left:57%;top:0;width:38%;height:42%;background:#171717;border-radius:48% 48% 35% 35%;clip-path:polygon(10% 22%,30% 0,85% 2%,100% 30%,87% 45%,80% 100%,15% 100%,12% 45%,0 35%)}
+ .model-shirt:before{content:"";position:absolute;left:25%;top:23%;width:48%;height:60%;border-radius:50%;background:#262321}
+ .model-shirt:after{content:"";position:absolute;left:4%;top:0;width:90%;height:25%;border-radius:50% 50% 0 0;background:#111}
+ .model-shirt span{display:none}
+ .hero-copy{position:absolute;z-index:4;left:22px;top:50%;transform:translateY(-43%);padding:0;width:54%;color:#fff}
+ .hero-copy h1{font-size:clamp(37px,10vw,58px);letter-spacing:-2px;line-height:.9;margin:0 0 20px;font-weight:900}
+ .hero .sub{font-size:clamp(12px,3.3vw,16px);line-height:1.45;color:#fff;margin:0}
+ .hero .cta{display:inline-flex;margin-top:22px;background:#fff;color:#111;border-radius:8px;padding:13px 17px;font-size:12px;letter-spacing:0;font-weight:700}
+ .intro{display:none}
+ .shop{background:#fff;padding:32px 16px 65px}
+ .section-head{display:block}
+ .section-head h2{font-size:30px;letter-spacing:-1px;margin:0 0 24px}
+ .section-head>p{display:none}
+ .filters{display:none}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
+ .product{position:relative;min-width:0;background:#fafafa;border:1px solid #eee;border-radius:12px;overflow:hidden;padding-bottom:10px}
+ .visual{height:clamp(170px,55vw,235px);margin:0;border-radius:0;background:#f3f3f3!important;display:grid;place-items:center}
+ .tee{position:relative;width:86%;height:83%;max-width:210px;max-height:210px;background:var(--tee-color,#171717);clip-path:polygon(24% 0,39% 0,45% 7%,55% 7%,61% 0,76% 0,100% 22%,86% 42%,76% 34%,76% 100%,24% 100%,24% 34%,14% 42%,0 22%);filter:drop-shadow(0 5px 5px #0002);display:grid;place-items:center}
+ .tee:before{content:"";position:absolute;top:0;left:39%;width:22%;height:12%;border-radius:0 0 50% 50%;background:#aaa8a2}
+ .tee span{position:relative;margin-left:20%;margin-top:-2%;font-size:clamp(12px,3vw,17px);font-weight:900;font-style:italic;letter-spacing:-1px;color:var(--logo-color,#fff)}
+ .product .visual>small{display:none}
+ .product .tag{z-index:2}
+ .wish{position:absolute;right:10px;top:10px;border:0;background:transparent;padding:2px;color:#111}
+ .wish svg{width:23px;height:23px;stroke-width:1.8}
+ .product-info{padding:10px 10px 8px;display:block}
+ .product-info h3{font-size:clamp(11px,3vw,14px);line-height:1.25;font-weight:700;margin:0 0 7px}
+ .product-info b{font-size:clamp(12px,3.2vw,15px);font-weight:700}
+ .add{margin:0 10px;width:calc(100% - 20px);background:#111;color:#fff;border:0;border-radius:8px;padding:12px 5px;display:flex;align-items:center;justify-content:center;gap:9px;font-size:clamp(9px,2.5vw,12px);letter-spacing:0;font-weight:600}
+ .manifesto,.contact,footer{display:none}
+}
+@media(min-width:701px){
+ .head-tools{display:flex;align-items:center;gap:22px}
+ .head-tools>button{position:relative;border:0;background:transparent;color:#fff;padding:0}
+ .head-tools svg{width:23px;height:23px}
+ .head-tools .bag i{display:none}
+ .hero{min-height:520px}
+ .hero-copy{position:absolute;z-index:4;left:7%;top:50%;transform:translateY(-50%);width:40%;padding:0}
+ .hero-art{position:absolute;inset:0;min-height:0}
+ .hero-art:before{left:47%;width:48%;height:94%;bottom:-15%}
+ .hero-art:after{left:64%;top:46%}
+ .hero-copy h1{font-size:clamp(58px,7vw,88px);line-height:.9;margin:0 0 24px}
+ .hero-copy .sub{font-size:17px;color:#fff}
+ .hero-copy .cta{background:#fff;color:#111;border-radius:8px;font-size:13px;letter-spacing:0;font-weight:700}
+ .intro{display:none}
+ .shop{background:#fff}
+ .section-head h2{font-size:38px;margin:0 0 26px}
+ .section-head>p{display:none}
+ .filters{display:none}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+ .product{position:relative;background:#fafafa;border:1px solid #eee;border-radius:12px;overflow:hidden;padding-bottom:12px}
+ .visual{height:300px;background:#f3f3f3!important}
+ .tee{background:var(--tee-color,#171717);clip-path:polygon(24% 0,39% 0,45% 7%,55% 7%,61% 0,76% 0,100% 22%,86% 42%,76% 34%,76% 100%,24% 100%,24% 34%,14% 42%,0 22%);filter:drop-shadow(0 5px 5px #0002)}
+ .tee span{font-weight:900;font-style:italic;color:var(--logo-color,#fff)}
+ .product .visual>small{display:none}
+ .wish{position:absolute;right:14px;top:14px;border:0;background:transparent;color:#111}
+ .product-info{padding:12px 14px 10px;display:block}
+ .product-info h3{font-size:15px;font-weight:700;margin:0 0 8px}
+ .product-info b{font-size:15px;font-weight:700}
+ .add{margin:0 14px;width:calc(100% - 28px);border-radius:8px}
+ .manifesto,.contact,footer{display:none}
+}
