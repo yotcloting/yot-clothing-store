@@ -3,7 +3,7 @@ import {useEffect,useMemo,useState} from "react";
 import {ArrowRight,ArrowDown,ShoppingBag,Menu,X,Plus,Minus} from "lucide-react";
 import {createClient} from "@supabase/supabase-js";
 const url=process.env.NEXT_PUBLIC_SUPABASE_URL||"";
-const key=process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY||"";
+const key=process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY||process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY||"";
 const db=url&&key?createClient(url,key):null;
 type Product={id:string,name:string,category:"HOMBRE"|"MUJER"|"KIDS",price:number,color:string,image_url:string,description:string,active:boolean};
 const samples:Product[]=[
