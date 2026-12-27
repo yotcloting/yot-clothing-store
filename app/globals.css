@@ -158,3 +158,28 @@
 .size-options button.selected{background:#111;color:#fff;border-color:#111}
 .size-panel .cta{width:100%;justify-content:center}
 .bag-line small{display:block;color:#777;font-size:11px;margin-top:5px}
+
+/* Editorial storefront refinements inspired by luxury fashion UX, adapted to YOT */
+@media(min-width:701px){
+ .intro{display:block;background:#f8f8f7;padding:88px 24px 96px}
+ .intro h2{font-size:clamp(38px,5vw,62px)}
+ .intro>p:last-child{font-size:14px}
+ .filters{display:flex;gap:28px;margin:36px 0 28px}
+ .filters button{font-size:11px;letter-spacing:1.6px}
+ .manifesto,.contact,footer{display:flex}
+ .manifesto{display:block}
+}
+@media(max-width:700px){
+ .header>.menu{display:flex!important;order:0;color:#fff;padding:4px}
+ .header .brand{margin-left:4px}
+ .nav{top:74px;z-index:15}
+ .filters{display:flex;gap:20px;margin:0 0 20px;overflow-x:auto;border:0}
+ .filters button{font-size:9px;white-space:nowrap;padding:9px 13px;border:1px solid #ddd;border-radius:20px;color:#333}
+ .filters button.active{background:#111;color:#fff;border-color:#111}
+ .intro{display:block;text-align:left;padding:54px 20px 58px;background:#f4f2ee}
+ .intro h2{font-size:34px;letter-spacing:-1.3px}
+ .intro>p:last-child{font-size:12px;line-height:1.7;margin:16px 0 0}
+ .manifesto{display:block;padding:65px 20px}
+ .contact{display:flex;padding:55px 22px}
+ footer{display:flex;padding:25px 20px}
+}
