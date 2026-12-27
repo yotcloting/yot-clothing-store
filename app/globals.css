@@ -234,3 +234,76 @@
 }
 
 .contact-actions{display:flex;flex-direction:column;gap:18px;min-width:190px}.contact-actions a{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:0 0 18px;border-bottom:1px solid currentColor;text-decoration:none;letter-spacing:.08em;font-size:14px}.contact-actions a:hover{opacity:.65}@media(max-width:640px){.contact-actions{width:100%;margin-top:24px}.contact-actions a{width:100%}}
+
+/* Simplified YOT manager */
+.manager-simple{max-width:980px;padding-top:34px}
+.manager-header{display:flex;justify-content:space-between;align-items:center;padding:12px 0 25px;border-bottom:1px solid var(--line)}
+.manager-header h1{font-size:clamp(38px,7vw,62px);letter-spacing:-3px;margin:12px 0}
+.manager-header>div>p:last-child{margin:0;color:var(--muted);font-size:13px}
+.manager-logout,.manager-refresh{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;padding:11px 14px;border-radius:8px;font-size:12px}
+.manager-nav{display:flex;gap:10px;padding:20px 0 26px;border-bottom:1px solid var(--line)}
+.manager-nav button{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:9px;padding:12px 17px;font-size:13px;color:#333}
+.manager-nav button.active{background:#171715;color:#fff;border-color:#171715}
+.manager-nav button span{font-size:10px;opacity:.7}
+.manager-message{background:#eae7df;border-radius:8px;padding:12px 15px;font-size:13px}
+.manager-section{padding:25px 0 60px}
+.manager-title{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:22px}
+.manager-title h2{font-size:28px;letter-spacing:-1px;margin:0 0 5px}
+.manager-title p{margin:0;color:var(--muted);font-size:13px}
+.manager-add{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:#171715;color:#fff;border:0;border-radius:8px;padding:13px 17px;font-size:13px}
+.manager-products{border-top:1px solid var(--line)}
+.manager-product{display:flex;align-items:center;gap:15px;padding:14px 0;border-bottom:1px solid var(--line)}
+.manager-product-image{width:64px;height:72px;background:#e7e4dd;display:grid;place-items:center;flex:none;overflow:hidden}
+.manager-product-image img{width:100%;height:100%;object-fit:cover}
+.manager-product-image span{font-weight:900;font-size:20px}
+.manager-product-info{display:flex;flex-direction:column;gap:5px;flex:1;min-width:0}
+.manager-product-info b{font-size:14px}
+.manager-product-info strong{font-size:14px}
+.manager-product-info small{font-size:11px;color:var(--muted)}
+.manager-product>button:not(.manager-delete){background:#fff;border:1px solid var(--line);border-radius:7px;padding:9px 13px;font-size:12px}
+.manager-delete{background:transparent;border:0;padding:9px;color:#777}
+.manager-form{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;margin:0 0 25px;display:grid;gap:16px}
+.manager-form-head{display:flex;justify-content:space-between;align-items:center}
+.manager-form-head h3{margin:0;font-size:19px}
+.manager-form-head button,.manager-form-actions>button:not(.manager-add){background:transparent;border:1px solid var(--line);border-radius:7px;padding:10px 13px;font-size:12px}
+.manager-form label{display:grid;gap:7px;font-size:13px;font-weight:600}
+.manager-form label small{font-size:11px;color:var(--muted);font-weight:400}
+.manager-form input,.manager-form select,.manager-form textarea,.manager-order select{width:100%;border:1px solid #d5d1c8;border-radius:7px;padding:12px;background:#faf9f6;color:#171715;font:inherit;font-size:14px}
+.manager-form-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.manager-check{display:flex!important;align-items:center;gap:10px!important;font-weight:400!important}
+.manager-check input{width:17px!important;height:17px}
+.manager-form-actions{display:flex;gap:10px;align-items:center}
+.manager-order{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:17px 0;border-top:1px solid var(--line)}
+.manager-order>div{display:grid;gap:6px;min-width:0}
+.manager-order>div b{font-size:14px}
+.manager-order>div strong{font-size:14px}
+.manager-order small{font-size:11px;color:var(--muted);overflow-wrap:anywhere}
+.manager-order>label{display:grid;gap:6px;min-width:150px;font-size:11px;color:var(--muted)}
+.manager-empty{padding:35px 20px;text-align:center;background:#f0eee9;border-radius:10px;color:var(--muted);font-size:13px}
+@media(max-width:600px){
+ .manager-simple{padding:22px 15px 65px}
+ .manager-header{align-items:flex-start}
+ .manager-header h1{font-size:43px}
+ .manager-header>div>p:last-child{max-width:220px;line-height:1.5}
+ .manager-logout{font-size:0;padding:10px}
+ .manager-logout svg{width:18px;height:18px}
+ .manager-nav{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;padding:16px 0}
+ .manager-nav button{justify-content:center;padding:11px 5px;font-size:11px;gap:5px}
+ .manager-title{align-items:flex-start;flex-direction:column}
+ .manager-title h2{font-size:25px}
+ .manager-add{width:100%}
+ .manager-product{gap:9px}
+ .manager-product-image{width:52px;height:62px}
+ .manager-product-info b{font-size:12px}
+ .manager-product-info strong{font-size:12px}
+ .manager-product-info small{font-size:9px}
+ .manager-product>button:not(.manager-delete){padding:8px 9px;font-size:11px}
+ .manager-delete{padding:5px}
+ .manager-form{padding:16px;gap:14px}
+ .manager-form-grid{grid-template-columns:1fr 1fr}
+ .manager-form-grid label:first-child{grid-column:1/-1}
+ .manager-order{align-items:stretch;flex-direction:column}
+ .manager-order>label{min-width:0}
+ .manager-form-actions{flex-direction:column;align-items:stretch}
+ .manager-form-actions button{width:100%}
+}
