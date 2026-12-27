@@ -149,3 +149,12 @@
  .add{margin:0 14px;width:calc(100% - 28px);border-radius:8px}
  .manifesto,.contact,footer{display:none}
 }
+
+
+/* YOT size selector */
+.size-panel>p:not(.eyebrow){color:#777;font-size:13px;margin:0 0 22px}
+.size-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0 24px}
+.size-options button{min-height:48px;border:1px solid #d8d8d8;border-radius:7px;background:#fff;color:#111;font-weight:650;font-size:14px}
+.size-options button.selected{background:#111;color:#fff;border-color:#111}
+.size-panel .cta{width:100%;justify-content:center}
+.bag-line small{display:block;color:#777;font-size:11px;margin-top:5px}
