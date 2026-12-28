@@ -1,1 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="96" fill="#171715"/><text x="256" y="292" text-anchor="middle" fill="#f3f1ec" font-family="Arial,Helvetica,sans-serif" font-size="154" font-weight="800" letter-spacing="-8">YOD</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="96" fill="#171715"/><path d="M92 124h92l72 112 72-112h92L292 286v102h-72V286z" fill="#f3f1ec"/><circle cx="256" cy="428" r="15" fill="#b9ad9a"/></svg>
