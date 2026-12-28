@@ -368,3 +368,28 @@
 .stock-state-on,.stock-state-off{font-size:12px;font-weight:700;letter-spacing:.7px;margin:18px 0 0!important}
 .stock-state-on{color:#287348!important}.stock-state-off{color:#a34838!important}
 @media(min-width:650px){.stock-nav-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.stock-size-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* YOT storefront refinement */
+.hero{min-height:690px;grid-template-columns:.82fr 1.18fr;gap:4vw;align-items:center;padding-top:65px;padding-bottom:95px}
+.hero-art{min-height:560px}
+.hero-campaign{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:center 35%;filter:saturate(.72)}
+.hero-image-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.03),rgba(0,0,0,.24))}
+.hero-copy h1{font-size:clamp(64px,9vw,126px);letter-spacing:-.075em}
+.hero-copy .sub{font-size:14px;letter-spacing:.2px}
+.cta{transition:background .2s,transform .2s}.cta:hover{background:#494640;transform:translateY(-2px)}
+.shop{padding-top:100px}
+.filters{overflow-x:auto;white-space:nowrap;scrollbar-width:none;padding-bottom:1px}
+.filters::-webkit-scrollbar{display:none}
+.filters button{flex:0 0 auto}
+.product{position:relative;min-width:0}
+.visual{background:#dedbd3}
+.product-photo{width:100%;height:100%;object-fit:cover;transition:transform .55s cubic-bezier(.2,.7,.2,1);filter:saturate(.78)}
+.product:hover .product-photo{transform:scale(1.035)}
+.wish{position:absolute;top:13px;right:13px;width:34px;height:34px;border:0;border-radius:50%;background:rgba(243,241,236,.9);display:grid;place-items:center}
+.wish svg{width:16px;height:16px}
+.wish.is-favorite{color:#171715}
+.product-info{min-height:78px}
+.add{transition:padding .2s,color .2s}.add:hover{padding-left:6px;color:#77746d}
+.contact-actions{display:flex;flex-direction:column;min-width:180px}
+.contact-actions a{display:flex;align-items:center;justify-content:space-between;gap:22px;border-bottom:1px solid;padding:14px 0;font-size:10px;letter-spacing:1px}
+@media(max-width:700px){.hero{padding-top:45px;gap:0}.hero-art{min-height:410px}.hero-copy h1{font-size:67px}.shop{padding-top:68px}.visual{height:250px}.contact-actions{min-width:0;width:100%}}
