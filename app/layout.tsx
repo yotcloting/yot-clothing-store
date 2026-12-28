@@ -2,10 +2,10 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import PwaRegister from "./pwa-register";
 export const metadata: Metadata = {
-  title: "YOT CLOTHING — Everyday, Elevated",
-  description: "Prendas esenciales para todos. YOT CLOTHING.",
+  title: "YOD CLOTHING — Everyday, Elevated",
+  description: "Prendas esenciales para todos. YOD CLOTHING.",
   manifest: "/manifest.webmanifest",
-  appleWebApp: { capable: true, statusBarStyle: "black-translucent", title: "YOT MANAGER" },
+  appleWebApp: { capable: true, statusBarStyle: "black-translucent", title: "YOD MANAGER" },
   icons: { icon: [{ url: "/icons/yot-manager.svg", type: "image/svg+xml" }], apple: "/icons/yot-manager.svg" },
 };
 export const viewport: Viewport = { themeColor: "#171715", width: "device-width", initialScale: 1 };
