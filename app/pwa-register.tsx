@@ -31,6 +31,9 @@ export default function PwaRegister() {
       if (document.visibilityState === "visible") void checkForUpdates();
     };
 
+    const onOnline = () => void checkForUpdates();
+    const onPageShow = () => void checkForUpdates();
+
     navigator.serviceWorker.addEventListener("controllerchange", onControllerChange);
 
     void navigator.serviceWorker.register("/sw.js", {
@@ -47,12 +50,18 @@ export default function PwaRegister() {
 
     document.addEventListener("visibilitychange", onVisibility);
     window.addEventListener("focus", onVisibility);
-    const interval = window.setInterval(() => void checkForUpdates(), 60 * 60 * 1000);
+    window.addEventListener("online", onOnline);
+    window.addEventListener("pageshow", onPageShow);
+    // Check periodically while the installed manager is open. Browsers may
+    // throttle background tabs, so also check on focus, visibility and resume.
+    const interval = window.setInterval(() => void checkForUpdates(), 5 * 60 * 1000);
 
     return () => {
       navigator.serviceWorker.removeEventListener("controllerchange", onControllerChange);
       document.removeEventListener("visibilitychange", onVisibility);
       window.removeEventListener("focus", onVisibility);
+      window.removeEventListener("online", onOnline);
+      window.removeEventListener("pageshow", onPageShow);
       window.clearInterval(interval);
     };
   }, []);
