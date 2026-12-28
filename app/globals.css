@@ -335,3 +335,14 @@
 .demo-stock-note{font-size:11px;color:#777;line-height:1.5;margin:0 0 12px}
 .size-options button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
 .size-options button small{font-size:10px;font-weight:400;opacity:.75}
+
+/* Stock manager quantity controls */
+.manager-stock-size{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:10px;border:1px solid var(--line);border-radius:10px;background:#faf9f6;min-width:0}
+.manager-stock-size-name{font-size:12px;font-weight:700;color:#222}
+.manager-stock-controls{display:flex;align-items:center;gap:5px;width:100%}
+.manager-stock-controls button{width:30px;height:34px;flex:0 0 30px;border:1px solid #d5d1c8;border-radius:7px;background:white;color:#171715;display:grid;place-items:center}
+.manager-stock-controls button:disabled{opacity:.35}
+.manager-stock-controls strong{min-width:20px;text-align:center;font-size:14px;color:#171715}
+.manager-stock-controls input{width:48px;min-width:0;margin-left:auto;border:1px solid #d5d1c8;border-radius:7px;padding:7px 4px;background:white;color:#171715;text-align:center;font:inherit;font-size:12px}
+.manager-stock-size>small{font-size:10px;font-weight:600;letter-spacing:.3px}
+.manager-stock-available{color:#287348}.manager-stock-empty{color:#a34838}
