@@ -3,7 +3,7 @@ create extension if not exists pgcrypto;
 create table if not exists public.products (
  id uuid primary key default gen_random_uuid(),
  name text not null,
- category text not null check (category in ('HOMBRE','MUJER','KIDS')),
+ category text not null check (category in ('HOMBRE','MUJER','NIÑO','NIÑA','KIDS','ACCESORIOS','GORRAS')),
  price numeric(10,2) not null default 0 check (price >= 0),
  color text not null default '',
  image_url text not null default '',
