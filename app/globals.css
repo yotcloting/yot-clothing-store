@@ -409,3 +409,12 @@
 .collection-tile-copy b{font-size:clamp(20px,2.4vw,32px);letter-spacing:-.7px}
 .collection-tile-copy i{display:flex;align-items:center;gap:8px;font-size:9px;font-style:normal;letter-spacing:1.2px;margin-top:8px}
 @media(max-width:700px){.collection-tiles{padding:54px 16px 58px}.collection-heading{display:block;margin-bottom:20px}.collection-heading h2{font-size:34px}.collection-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.collection-tile{min-height:250px}.collection-tile-copy{left:12px;right:10px;bottom:14px;gap:6px}.collection-tile-copy small{font-size:7px;letter-spacing:1px}.collection-tile-copy b{font-size:21px}.collection-tile-copy i{font-size:8px}}
+
+/* Demo checkout and quantity controls */
+.size-options button:disabled{opacity:.35;cursor:not-allowed;text-decoration:line-through}
+.size-panel .cta:disabled{opacity:.4;cursor:not-allowed}
+.bag-line-qty{display:flex;align-items:center;gap:8px}
+.bag-line-qty button{display:grid;place-items:center;width:27px;height:27px;border:1px solid #ddd;border-radius:50%;background:#fff;color:#111}
+.bag-line-qty b{font-size:12px;min-width:12px;text-align:center}
+.checkout-note{background:#f1eee8;padding:12px;border-radius:6px;color:#333;font-size:12px;line-height:1.5}
+.test-checkout select{width:100%;padding:12px;border:1px solid #ddd;border-radius:6px;background:#fff;color:#111}
