@@ -329,3 +329,9 @@
 .manager-stock-sizes input{width:100%;min-width:0;border:1px solid #d5d1c8;border-radius:7px;padding:10px 7px;background:#faf9f6;font:inherit;color:#171715}
 .manager-stock-sizes label small{font-size:10px}
 @media(max-width:600px){.manager-stock-heading{flex-direction:column;gap:4px}.manager-stock-sizes{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}}
+
+/* Clearly labeled demo stock in the public storefront */
+.demo-stock-label{display:block!important;margin-top:7px;color:#777!important;font-size:9px!important;letter-spacing:.7px}
+.demo-stock-note{font-size:11px;color:#777;line-height:1.5;margin:0 0 12px}
+.size-options button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.size-options button small{font-size:10px;font-weight:400;opacity:.75}
