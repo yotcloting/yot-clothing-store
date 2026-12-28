@@ -393,3 +393,19 @@
 .contact-actions{display:flex;flex-direction:column;min-width:180px}
 .contact-actions a{display:flex;align-items:center;justify-content:space-between;gap:22px;border-bottom:1px solid;padding:14px 0;font-size:10px;letter-spacing:1px}
 @media(max-width:700px){.hero{padding-top:45px;gap:0}.hero-art{min-height:410px}.hero-copy h1{font-size:67px}.shop{padding-top:68px}.visual{height:250px}.contact-actions{min-width:0;width:100%}}
+
+/* Visual collection navigation */
+.collection-tiles{padding:76px 7vw 88px;background:#eeece7}
+.collection-heading{display:flex;align-items:end;justify-content:space-between;margin-bottom:28px}
+.collection-heading .eyebrow{margin:0 0 8px}
+.collection-heading h2{font-size:clamp(34px,4.5vw,56px);margin:0;line-height:.98}
+.collection-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.collection-tile{position:relative;display:block;padding:0;border:0;overflow:hidden;background:#272727;min-height:360px;text-align:left;color:#fff}
+.collection-tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.72);transition:transform .6s ease}
+.collection-tile:hover img{transform:scale(1.05)}
+.collection-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.03) 20%,rgba(0,0,0,.68) 100%)}
+.collection-tile-copy{position:absolute;left:20px;right:18px;bottom:22px;display:flex;flex-direction:column;gap:8px}
+.collection-tile-copy small{font-size:9px;letter-spacing:1.6px}
+.collection-tile-copy b{font-size:clamp(20px,2.4vw,32px);letter-spacing:-.7px}
+.collection-tile-copy i{display:flex;align-items:center;gap:8px;font-size:9px;font-style:normal;letter-spacing:1.2px;margin-top:8px}
+@media(max-width:700px){.collection-tiles{padding:54px 16px 58px}.collection-heading{display:block;margin-bottom:20px}.collection-heading h2{font-size:34px}.collection-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.collection-tile{min-height:250px}.collection-tile-copy{left:12px;right:10px;bottom:14px;gap:6px}.collection-tile-copy small{font-size:7px;letter-spacing:1px}.collection-tile-copy b{font-size:21px}.collection-tile-copy i{font-size:8px}}
