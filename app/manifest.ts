@@ -2,9 +2,9 @@ import type { MetadataRoute } from "next";
 export default function manifest(): MetadataRoute.Manifest {
   return {
     id: "/admin",
-    name: "YOT CLOTHING — MANAGER",
-    short_name: "YOT MANAGER",
-    description: "Panel privado para gestionar YOT CLOTHING.",
+    name: "YOD CLOTHING — MANAGER",
+    short_name: "YOD MANAGER",
+    description: "Panel privado para gestionar YOD CLOTHING.",
     start_url: "/admin",
     scope: "/",
     display: "standalone",
