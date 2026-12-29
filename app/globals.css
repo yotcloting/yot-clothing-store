@@ -455,3 +455,11 @@ body{background:#fff;color:#090909;font-family:Arial,Helvetica,sans-serif}
 .contact-actions{display:flex;gap:25px;align-items:center}
 .contact-actions a{display:flex;align-items:center;gap:10px;border-bottom:1px solid;padding:12px 0;font-size:11px;letter-spacing:1px}
 @media(max-width:700px){.contact{display:flex!important;flex-direction:column;align-items:flex-start;gap:18px;padding:45px 22px}.contact-actions{width:100%;gap:25px}.brand-story-panel{padding:38px 22px 25px}.brand-story-panel>img{width:105px;height:105px}}
+
+/* Compact, discreet contact disclosure */
+.contact-actions{min-width:0;align-items:flex-start;gap:8px}
+.contact-toggle{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:10px 15px;border:1px solid rgba(0,0,0,.32);border-radius:4px;background:transparent;color:inherit;font:inherit;font-size:11px;letter-spacing:.1em;cursor:pointer}
+.contact-toggle:hover{background:rgba(0,0,0,.045)}
+.contact-options{display:flex;align-items:center;gap:16px;padding:2px 2px 0}
+.contact-options a{padding:4px 0;border:0;font-size:11px;letter-spacing:.04em;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.contact-actions{width:auto;margin-top:12px}.contact-toggle{font-size:10px;padding:9px 13px}.contact-options{gap:14px}.contact-options a{width:auto;font-size:10px}}
