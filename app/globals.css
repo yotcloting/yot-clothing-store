@@ -439,3 +439,19 @@ body{background:#fff;color:#090909;font-family:Arial,Helvetica,sans-serif}
 .header-brand-emblem{display:block;width:52px;height:52px;object-fit:contain;flex:0 0 auto}
 .header .brand{gap:9px}
 @media(max-width:700px){.header-brand-emblem{width:48px;height:48px}}
+
+/* YOT requested interactions: contact, brand story and quantity */
+.quantity-picker{display:flex;align-items:center;justify-content:space-between;margin:6px 0 22px;padding:13px 0;border-top:1px solid #e5e5e5;border-bottom:1px solid #e5e5e5;font-size:11px;letter-spacing:1px}
+.quantity-picker>div{display:flex;align-items:center;gap:15px}
+.quantity-picker button{width:34px;height:34px;border:1px solid #ddd;border-radius:50%;background:#fff;display:grid;place-items:center}
+.quantity-picker b{font-size:14px;min-width:16px;text-align:center}
+.brand-story-backdrop{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.68);display:grid;place-items:center;padding:18px}
+.brand-story-panel{position:relative;width:min(560px,100%);max-height:90vh;overflow:auto;background:#fff;color:#111;padding:42px 32px 32px;text-align:center;border-radius:10px}
+.brand-story-panel>img{width:125px;height:125px;object-fit:contain;background:#050505;margin:0 auto 15px}
+.brand-story-panel h2{font-size:clamp(25px,5vw,36px);line-height:1.15;letter-spacing:1px}
+.brand-story-panel>p:not(.eyebrow){font-size:14px;line-height:1.8;color:#555;max-width:440px;margin:15px auto}
+.brand-story-panel .cta{margin-top:15px;background:#050505;color:#fff;border:0;justify-content:center}
+.brand-story-panel .bag-close{position:absolute;top:12px;right:12px}
+.contact-actions{display:flex;gap:25px;align-items:center}
+.contact-actions a{display:flex;align-items:center;gap:10px;border-bottom:1px solid;padding:12px 0;font-size:11px;letter-spacing:1px}
+@media(max-width:700px){.contact{display:flex!important;flex-direction:column;align-items:flex-start;gap:18px;padding:45px 22px}.contact-actions{width:100%;gap:25px}.brand-story-panel{padding:38px 22px 25px}.brand-story-panel>img{width:105px;height:105px}}
